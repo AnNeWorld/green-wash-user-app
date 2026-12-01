@@ -109,7 +109,6 @@ flutter:
     - assets/bottal/
     - assets/fonts/
     - assets/images/
-    - assets/logos/
     - assets/lottie/
     - assets/waterimage/
     - assets/success.json
